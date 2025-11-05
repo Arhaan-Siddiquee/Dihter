@@ -518,9 +518,9 @@ export default function DitherBoy() {
           <div className="flex items-center justify-between">
             <div>
               <h1 className="text-3xl font-light tracking-tight mb-1">
-                DITHER<span className="font-extralight text-neutral-400">Polka</span>
+                DITHER<span className="font-extralight text-neutral-400">PolkaProject</span>
               </h1>
-              <p className="text-xs text-neutral-500 tracking-widest uppercase">Free and Open source provided by ArSid</p>
+              <p className="text-xs text-neutral-500 tracking-widest ">Free and Open source provided by ArSid</p>
             </div>
             <Sparkles className="w-7 h-7 text-neutral-400" strokeWidth={1} />
           </div>
